@@ -1094,5 +1094,83 @@
     "aliases": [],
     "source": "https://www.kt-recruiting.com/_next/image?url=%2Fassets%2Fkt-logo.png&w=1200&q=75",
     "bg": "#111827"
+  },
+  {
+    "name": "University of Louisville",
+    "logo": "/logos/university-of-louisville.png",
+    "aliases": [],
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png"
+  },
+  {
+    "name": "Baylor University",
+    "logo": "/logos/baylor-university.png",
+    "aliases": [],
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png"
+  },
+  {
+    "name": "Texas State University",
+    "logo": "/logos/texas-state-university.png",
+    "aliases": [],
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png"
+  },
+  {
+    "name": "Utah Tech University",
+    "logo": "/logos/utah-tech-university.png",
+    "aliases": [],
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/3101.png"
+  },
+  {
+    "name": "University of Alabama",
+    "logo": "/logos/university-of-alabama.png",
+    "aliases": [],
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png"
+  },
+  {
+    "name": "Tulane University",
+    "logo": "/logos/tulane-university.png",
+    "aliases": [],
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png"
+  },
+  {
+    "name": "Kent State University",
+    "logo": "/logos/kent-state-university.png",
+    "aliases": [],
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2309.png"
+  },
+  {
+    "name": "James Madison University",
+    "logo": "/logos/james-madison-university.png",
+    "aliases": [],
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png"
+  },
+  {
+    "name": "Miami University",
+    "logo": "/logos/miami-university.png",
+    "aliases": [],
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png"
+  },
+  {
+    "name": "Wingate University",
+    "logo": "/logos/wingate-university.png",
+    "aliases": [],
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/351.png"
+  },
+  {
+    "name": "University of Tennessee at Chattanooga",
+    "logo": "/logos/university-of-tennessee-at-chattanooga.png",
+    "aliases": [],
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/236.png"
+  },
+  {
+    "name": "Rhodes College",
+    "logo": "/logos/rhodes-college.png",
+    "aliases": [],
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2519.png"
+  },
+  {
+    "name": "University of St. Thomas",
+    "logo": "/logos/university-of-st-thomas.png",
+    "aliases": [],
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2900.png"
   }
 ]
