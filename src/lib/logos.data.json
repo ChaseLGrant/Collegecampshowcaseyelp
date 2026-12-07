@@ -1172,5 +1172,21 @@
     "logo": "/logos/university-of-st-thomas.png",
     "aliases": [],
     "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2900.png"
+  },
+  {
+    "name": "Angelo State University",
+    "logo": "/logos/angelo-state-university.png",
+    "aliases": [
+      "Angelo State"
+    ],
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2025.png"
+  },
+  {
+    "name": "George Fox University",
+    "logo": "/logos/george-fox-university.png",
+    "aliases": [
+      "George Fox"
+    ],
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/415.png"
   }
 ]
