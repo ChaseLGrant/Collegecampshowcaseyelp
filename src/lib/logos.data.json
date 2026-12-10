@@ -1188,5 +1188,11 @@
       "George Fox"
     ],
     "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/415.png"
+  },
+  {
+    "name": "Occidental College",
+    "logo": "/logos/occidental-college.png",
+    "aliases": [],
+    "source": "https://oxyathletics.com/images/logos/site/site.png"
   }
 ]
